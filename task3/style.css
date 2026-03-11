@@ -1,0 +1,19 @@
+.blue-bold { 
+    color: blue;
+    font-weight: bold;
+}
+
+.red-bold {
+    color: red;
+    font-weight: bold;
+}
+
+.green-bold {
+    color: green;
+    font-weight: bold;
+}
+
+ul{
+   color: #a00909cf;
+   font-weight:bold;
+}
